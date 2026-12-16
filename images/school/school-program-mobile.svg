@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="95" height="36" viewBox="0 0 95 36" font-family="&quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;"><rect x=".5" y=".5" width="91" height="35" rx="7" fill="#ffb76b" stroke="#ffb76b" /><text x="46" y="15.605" text-anchor="middle" font-size="10.3" font-weight="500" fill="#1a1a12">Программа</text><text x="46" y="27.605" text-anchor="middle" font-size="10.3" font-weight="500" fill="#1a1a12">и обучение</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="36" viewBox="0 0 95 36" font-family="&quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;">
+  <defs>
+    <linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#2c68b4" />
+      <stop offset="0.47" stop-color="#194586" />
+      <stop offset="1" stop-color="#10264f" />
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="66%" y2="100%">
+      <stop offset="0" stop-color="#badcff" />
+      <stop offset="0.45" stop-color="#527fae" />
+      <stop offset="1" stop-color="#233f67" />
+    </linearGradient>
+    <linearGradient id="bevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#cee6ff" />
+      <stop offset="0.55" stop-color="#7caad6" />
+      <stop offset="1" stop-color="#263e5a" />
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="91" height="35" rx="7" fill="#06101e" stroke="#133053" />
+  <rect x=".5" y=".5" width="91" height="33" rx="7" fill="url(#face)" stroke="url(#edge)" />
+  <path d="M8 2H84" stroke="url(#bevel)" stroke-opacity=".40" stroke-linecap="round" />
+  <text x="46" y="15.605" text-anchor="middle" font-size="10.3" font-weight="600" fill="#f0f7ff">Программа</text>
+  <text x="46" y="27.605" text-anchor="middle" font-size="10.3" font-weight="600" fill="#f0f7ff">и обучение</text>
+</svg>

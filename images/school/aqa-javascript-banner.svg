@@ -1,1 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="&quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;"><defs><radialGradient id="warm" cx="0" cy="0" r="1" gradientTransform="translate(105 42) scale(850 650)" gradientUnits="userSpaceOnUse"><stop stop-color="#ffb76b" stop-opacity=".085" /><stop offset="1" stop-color="#101114" stop-opacity="0" /></radialGradient><linearGradient id="edge" x1="0" x2="1"><stop stop-color="#ffb76b" stop-opacity=".5" /><stop offset="1" stop-color="#ffb76b" stop-opacity="0" /></linearGradient><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252226" /><stop offset="1" stop-color="#15161a" /></linearGradient></defs><rect x=".75" y=".75" width="1598.5" height="638.5" rx="29" fill="#101114" stroke="#34343a" stroke-width="1.5" /><rect x="1" y="1" width="1598" height="638" rx="29" fill="url(#warm)" /><path d="M57 122H1543" stroke="#2c2d31" /><path d="M57 122H780" stroke="url(#edge)" /><rect x="56" y="47" width="39" height="39" rx="12" fill="#ffb76b" /><path d="M1115 146L1512 220L1454 517L1057 443Z" fill="#121316" stroke="#323036" stroke-width="1.4" /><rect x="1051" y="198" width="448" height="287" rx="24" fill="url(#plate)" stroke="#4a3b30" stroke-width="1.5" /><path d="M1076 250H1473" stroke="#3b3531" /><circle cx="1081" cy="226" r="4" fill="#ffb76b" /><circle cx="1097" cy="226" r="4" fill="#6b6560" /><circle cx="1113" cy="226" r="4" fill="#4b4847" /><rect x="1220" y="163" width="246" height="49" rx="24.5" fill="#191a1f" stroke="#3b3938" /><circle cx="1248" cy="187.5" r="4" fill="#ffb76b" /><rect x="1080" y="464" width="122" height="53" rx="12" fill="#18191e" stroke="#3a3634" /><rect x="1218" y="464" width="122" height="53" rx="12" fill="#18191e" stroke="#3a3634" /><rect x="1356" y="464" width="122" height="53" rx="12" fill="#18191e" stroke="#3a3634" /><path d="M57 556H1543" stroke="#303035" /><text x="75.5" y="75" font-size="26" font-weight="600" fill="#19191a" text-anchor="middle">P</text><text x="111" y="77" font-size="27" font-weight="600" fill="#f1f2f4">PalmekaProCode</text><text x="1428" y="77" font-size="18" font-weight="400" fill="#b2b3bb" text-anchor="end">Школа тестирования</text><text x="56" y="177" font-size="13" font-weight="500" fill="#ffb76b" letter-spacing="2">AQA / JAVASCRIPT / PLAYWRIGHT</text><text x="50" y="288" font-size="96" font-weight="600" fill="#f1f2f4">Обучаю AQA</text><text x="50" y="404" font-size="96" font-weight="600" fill="#f1f2f4">на <tspan fill="#ffb76b">JavaScript</tspan></text><text x="56" y="467" font-size="24" font-weight="400" fill="#afb1bb">От первой проверки до автотестов</text><text x="56" y="503" font-size="24" font-weight="400" fill="#afb1bb">на Playwright, с API и базами данных.</text><text x="1416" y="232" font-size="14" font-weight="400" fill="#aaa29b" text-anchor="end">JavaScript</text><text x="1275" y="425" font-size="176" font-weight="600" fill="#ffb76b" text-anchor="middle">JS</text><text x="1267" y="195" font-size="20" font-weight="500" fill="#f1f2f4">Playwright</text><text x="1141" y="499" font-size="22" font-weight="600" fill="#dcd9d7" text-anchor="middle">UI</text><text x="1279" y="499" font-size="22" font-weight="600" fill="#dcd9d7" text-anchor="middle">API</text><text x="1417" y="499" font-size="22" font-weight="600" fill="#dcd9d7" text-anchor="middle">БД</text><text x="56" y="603" font-size="22" font-weight="600" fill="#f1f2f4">Евгений Михайлов</text><text x="374" y="603" font-size="18" font-weight="400" fill="#92949e">Преподаватель AQA</text><text x="1454" y="603" font-size="18" font-weight="400" fill="#ffb76b" text-anchor="end">palmekaprocode.ru</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="&quot;Mona Sans VF&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;">
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#050c18" />
+      <stop offset="0.45" stop-color="#071224" />
+      <stop offset="1" stop-color="#0b2241" />
+    </linearGradient>
+    <linearGradient id="outer-edge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#657c98" />
+      <stop offset="0.32" stop-color="#1c395e" />
+      <stop offset="0.72" stop-color="#1c3557" />
+      <stop offset="1" stop-color="#356cb4" />
+    </linearGradient>
+    <radialGradient id="blue-light" gradientUnits="userSpaceOnUse" cx="1280" cy="0" r="640" gradientTransform="translate(0 421) scale(1 .60)">
+      <stop offset="0" stop-color="#136fff" stop-opacity=".34" />
+      <stop offset="1" stop-color="#136fff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rule-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#8bc2ff" />
+      <stop offset="0.3" stop-color="#3679c2" />
+      <stop offset="1" stop-color="#0d2441" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#f7fbff" />
+      <stop offset="0.34" stop-color="#dce8f8" />
+      <stop offset="0.52" stop-color="#9db4cf" />
+      <stop offset="0.67" stop-color="#eff5ff" />
+      <stop offset="1" stop-color="#bdcee3" />
+    </linearGradient>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#26384d" />
+      <stop offset="0.38" stop-color="#15253a" />
+      <stop offset="0.76" stop-color="#0c1523" />
+      <stop offset="1" stop-color="#132943" />
+    </linearGradient>
+    <linearGradient id="plate-edge" x1="0%" y1="0%" x2="83%" y2="100%">
+      <stop offset="0" stop-color="#eff8ff" />
+      <stop offset="0.28" stop-color="#647d9f" />
+      <stop offset="0.65" stop-color="#2a405e" />
+      <stop offset="1" stop-color="#6bacff" />
+    </linearGradient>
+    <linearGradient id="chassis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#132438" />
+      <stop offset="0.56" stop-color="#071325" />
+      <stop offset="0.81" stop-color="#101e33" />
+      <stop offset="1" stop-color="#174574" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="96%" y2="100%">
+      <stop offset="0" stop-color="#1a385d" />
+      <stop offset="0.55" stop-color="#102238" />
+      <stop offset="1" stop-color="#090f1d" />
+    </linearGradient>
+    <linearGradient id="module" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#2d4663" />
+      <stop offset="0.44" stop-color="#162a45" />
+      <stop offset="1" stop-color="#0b172a" />
+    </linearGradient>
+    <linearGradient id="blue-bevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#c2eaff" />
+      <stop offset="0.39" stop-color="#63a6f1" />
+      <stop offset="1" stop-color="#245991" />
+    </linearGradient>
+    <clipPath id="plate-clip">
+      <rect x="1053" y="200" width="444" height="283" rx="22" />
+    </clipPath>
+    <pattern id="brushed-metal" width="86" height="13" patternUnits="userSpaceOnUse">
+      <path d="M0 1.5H86" stroke="#cee4fc" stroke-opacity=".13" stroke-width=".65" />
+      <path d="M0 4.5H61" stroke="#cee4fc" stroke-opacity=".05" stroke-width=".65" />
+      <path d="M31 7.5H86" stroke="#cee4fc" stroke-opacity=".08" stroke-width=".65" />
+      <path d="M0 11.5H34" stroke="#cee4fc" stroke-opacity=".08" stroke-width=".65" />
+    </pattern>
+    <filter id="cast-shadow" x="-20%" y="-40%" width="140%" height="190%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+  <rect x=".75" y=".75" width="1598.5" height="638.5" rx="29" fill="url(#surface)" stroke="url(#outer-edge)" stroke-width="1.5" />
+  <rect x="1" y="1" width="1598" height="638" rx="29" fill="url(#blue-light)" />
+  <path d="M57 122H1543" stroke="#263b56" />
+  <path d="M57 122H780" stroke="url(#rule-light)" />
+  <rect x="56" y="47" width="39" height="39" rx="12" fill="url(#blue-bevel)" />
+  <path d="M1115 146L1512 220L1454 517L1057 443Z" fill="url(#chassis)" stroke="#416489" stroke-width="1.4" />
+  <rect x="1049" y="220" width="465" height="288" rx="26" fill="#01050d" fill-opacity=".86" filter="url(#cast-shadow)" />
+  <path d="M1497 218L1512 231V464Q1512 494 1481 503H1082L1066 483H1475Q1498 483 1498 460Z" fill="url(#chassis)" stroke="#294a70" stroke-width="1.5" />
+  <rect x="1051" y="198" width="448" height="287" rx="24" fill="url(#plate)" stroke="url(#plate-edge)" stroke-width="2.5" />
+  <g clip-path="url(#plate-clip)">
+    <rect x="1053" y="200" width="444" height="283" fill="url(#brushed-metal)" opacity=".43" />
+    <rect x="1057" y="204" width="436" height="275" rx="20" fill="none" stroke="#accbeb" stroke-opacity=".15" />
+  </g>
+  <path d="M1076 250H1473" stroke="#436589" />
+  <circle cx="1081" cy="226" r="4" fill="#8fcbff" />
+  <circle cx="1097" cy="226" r="4" fill="#839dbc" />
+  <circle cx="1113" cy="226" r="4" fill="#3e5a80" />
+  <rect x="1220" y="167" width="246" height="49" rx="24.5" fill="#050e1d" opacity=".85" />
+  <rect x="1220" y="163" width="246" height="49" rx="24.5" fill="url(#panel)" stroke="#6a92bf" />
+  <circle cx="1248" cy="187.5" r="4" fill="#8fcbff" />
+  <rect x="1080" y="464" width="122" height="53" rx="12" fill="url(#module)" stroke="#4c6b8f" />
+  <rect x="1218" y="464" width="122" height="53" rx="12" fill="url(#module)" stroke="#4c6b8f" />
+  <rect x="1356" y="464" width="122" height="53" rx="12" fill="url(#module)" stroke="#4c6b8f" />
+  <path d="M57 556H1543" stroke="#274364" />
+  <text x="75.5" y="75" font-size="26" font-weight="600" fill="#0a192d" text-anchor="middle">P</text>
+  <text x="111" y="77" font-size="27" font-weight="600" fill="#edf5ff">PalmekaProCode</text>
+  <text x="1428" y="77" font-size="18" font-weight="400" fill="#bacce2" text-anchor="end">Школа тестирования</text>
+  <text x="56" y="177" font-size="13" font-weight="500" fill="#8fcbff" letter-spacing="2">AQA / JAVASCRIPT / PLAYWRIGHT</text>
+  <text x="50" y="288" font-size="96" font-weight="750" fill="url(#steel)">Обучаю AQA</text>
+  <text x="50" y="404" font-size="96" font-weight="750" fill="url(#steel)">на <tspan fill="url(#steel)">JavaScript</tspan></text>
+  <text x="56" y="467" font-size="24" font-weight="400" fill="#c3d3e6">От первой проверки до автотестов</text>
+  <text x="56" y="503" font-size="24" font-weight="400" fill="#c3d3e6">на Playwright, с API и базами данных.</text>
+  <text x="1416" y="232" font-size="14" font-weight="400" fill="#a7bfdc" text-anchor="end">JavaScript</text>
+  <text x="1275" y="425" font-size="176" font-weight="750" fill="url(#steel)" text-anchor="middle">JS</text>
+  <text x="1267" y="195" font-size="20" font-weight="500" fill="#edf5ff">Playwright</text>
+  <text x="1141" y="499" font-size="22" font-weight="600" fill="#e1ecf9" text-anchor="middle">UI</text>
+  <text x="1279" y="499" font-size="22" font-weight="600" fill="#e1ecf9" text-anchor="middle">API</text>
+  <text x="1417" y="499" font-size="22" font-weight="600" fill="#e1ecf9" text-anchor="middle">БД</text>
+  <text x="56" y="603" font-size="22" font-weight="600" fill="#edf5ff">Евгений Михайлов</text>
+  <text x="374" y="603" font-size="18" font-weight="400" fill="#9eb5cf">Преподаватель AQA</text>
+  <text x="1454" y="603" font-size="18" font-weight="400" fill="#8fcbff" text-anchor="end">palmekaprocode.ru</text>
+</svg>
