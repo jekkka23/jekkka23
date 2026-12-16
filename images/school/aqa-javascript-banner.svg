@@ -101,8 +101,8 @@
   <text x="111" y="77" font-size="27" font-weight="600" fill="#edf5ff">PalmekaProCode</text>
   <text x="1428" y="77" font-size="18" font-weight="400" fill="#bacce2" text-anchor="end">Школа тестирования</text>
   <text x="56" y="177" font-size="13" font-weight="500" fill="#8fcbff" letter-spacing="2">AQA / JAVASCRIPT / PLAYWRIGHT</text>
-  <text x="50" y="288" font-size="96" font-weight="750" fill="url(#steel)">Обучаю AQA</text>
-  <text x="50" y="404" font-size="96" font-weight="750" fill="url(#steel)">на <tspan fill="url(#steel)">JavaScript</tspan></text>
+  <text x="50" y="288" font-size="96" font-weight="750" fill="url(#steel)">Преподаю</text>
+  <text x="50" y="404" font-size="96" font-weight="750" fill="url(#steel)">в школе AQA</text>
   <text x="56" y="467" font-size="24" font-weight="400" fill="#c3d3e6">От первой проверки до автотестов</text>
   <text x="56" y="503" font-size="24" font-weight="400" fill="#c3d3e6">на Playwright, с API и базами данных.</text>
   <text x="1416" y="232" font-size="14" font-weight="400" fill="#a7bfdc" text-anchor="end">JavaScript</text>
