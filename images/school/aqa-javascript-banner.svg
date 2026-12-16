@@ -103,8 +103,8 @@
   <text x="56" y="177" font-size="13" font-weight="500" fill="#8fcbff" letter-spacing="2">AQA / JAVASCRIPT / PLAYWRIGHT</text>
   <text x="50" y="288" font-size="96" font-weight="750" fill="url(#steel)">Преподаю</text>
   <text x="50" y="404" font-size="96" font-weight="750" fill="url(#steel)">в школе AQA</text>
-  <text x="56" y="467" font-size="24" font-weight="400" fill="#c3d3e6">От первой проверки до автотестов</text>
-  <text x="56" y="503" font-size="24" font-weight="400" fill="#c3d3e6">на Playwright, с API и базами данных.</text>
+  <text x="56" y="467" font-size="24" font-weight="400" fill="#c3d3e6">От ручной проверки до автотестов</text>
+  <text x="56" y="503" font-size="24" font-weight="400" fill="#c3d3e6">на Playwright с API и базами данных.</text>
   <text x="1416" y="232" font-size="14" font-weight="400" fill="#a7bfdc" text-anchor="end">JavaScript</text>
   <text x="1275" y="425" font-size="176" font-weight="750" fill="url(#steel)" text-anchor="middle">JS</text>
   <text x="1267" y="195" font-size="20" font-weight="500" fill="#edf5ff">Playwright</text>
